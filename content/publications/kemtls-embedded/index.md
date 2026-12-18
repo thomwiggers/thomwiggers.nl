@@ -16,8 +16,9 @@ publishDate: 2022-12-06T12:01:41+01:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "SPACE 2022: International Conference on Security, Privacy and Applied Cryptographic Engineering"
-publication_short: "SPACE 2022"
+publication:
+  name: "SPACE 2022: International Conference on Security, Privacy and Applied Cryptographic Engineering"
+  short_name: "SPACE 2022"
 
 abstract: |
   TLS is ubiquitous in modern computer networks.

@@ -20,8 +20,9 @@ publishDate: 2025-10-29T11:35:38+01:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "IEEE Security & Privacy 2026"
-publication_short: "IEEE S&P 2026"
+publication:
+  name: "IEEE Security & Privacy 2026"
+  short_name: "IEEE S&P 2026"
 
 abstract: >
   WireGuard is a VPN based on the Noise protocol, known for its high

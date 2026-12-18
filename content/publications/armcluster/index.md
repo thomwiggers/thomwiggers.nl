@@ -3,8 +3,9 @@ title: "Energy-efficient ARM64 Cluster with Cryptanalytic Applications: 80 cores
 date: "2019-06-20"
 authors: ["thom"]
 publication_types: ["paper-conference"]
-publication: "Progress in Cryptology -- LATINCRYPT 2017"
-publication_short: "LATINCRYPT 2017"
+publication:
+  name: "Progress in Cryptology -- LATINCRYPT 2017"
+  short_name: "LATINCRYPT 2017"
 abstract: |
   Getting a lot of CPU power used to be an expensive under-taking.
   Servers with many cores cost a lot of money and consume large amounts of energy.

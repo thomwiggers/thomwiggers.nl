@@ -17,8 +17,8 @@ publishDate: 2023-05-01T16:01:22+02:00
 publication_types: ["thesis"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Radboud University"
-publication_short: ""
+publication:
+  name: "Radboud University"
 
 abstract: >
   Ph.D. thesis on post-quantum cryptography in TLS.

@@ -21,8 +21,9 @@ publishDate: 2025-10-29T11:48:20+01:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "6th NIST PQC Standardization Conference"
-publication_short: "NIST PQC Conference"
+publication:
+  name: "6th NIST PQC Standardization Conference"
+  short_name: "NIST PQC Conference"
 
 abstract: >
   The Signal protocol relies on a special handshake protocol, formerly X3DH and

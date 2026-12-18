@@ -19,8 +19,8 @@ publishDate: 2025-08-15T14:17:10-07:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "USENIX Security '25"
-publication_short: ""
+publication:
+  name: "USENIX Security '25"
 
 abstract: |
   The Signal protocol relies on a special handshake protocol, formerly X3DH and

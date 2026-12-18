@@ -1,0 +1,34 @@
+{{ if .IsPage | and (eq .Type "publications") }}
+{{/* based on page_metadata_authors.html */}}
+{{- $authors := .Params.authors -}}
+{{- if $authors -}}
+  {{- if not (reflect.IsSlice $authors) }}{{ $authors = slice $authors }}{{ end -}}
+  {{- range $authors -}}
+    {{- $profile := partial "functions/get_author_profile" (dict "slug" (. | urlize) "title" .) }}
+    <meta name="citation_author" content="{{ $profile.title | default . }}" />
+  {{- end -}}
+{{- end }}
+
+<meta name="citation_title" content="{{ .Title }}" />
+<meta name="citation_publication_date" content="{{ .Params.Date.Format "2006/01/02" }}" />
+
+{{ $resource := .Page.Resources.GetMatch (printf "%s.pdf" .Page.File.ContentBaseName) }}
+{{ with $resource }}
+  <meta name="citation_pdf_url" content="https://thomwiggers.nl{{ .RelPermalink }}" />
+{{ else }}
+  {{ if .Params.url_pdf }}
+    <meta name="citation_pdf_url" content="{{ .Params.url_pdf | absURL }}" />
+  {{ end }}
+{{ end }}
+
+{{ $pub := partial "functions/resolve_publication.html" . }}
+{{ with $pub.name -}}
+{{ if in $.Params.publication_types "thesis" -}}
+<meta name="citation_dissertation_institution" content="{{ $pub.name }}" />
+{{ else if in $.Params.publication_types "paper-conference" }}
+<meta name="citation_conference_title" content="{{ $pub.name }}" />
+{{ else if in $.Params.publication_types "article-journal" }}
+<meta name="citation_journal_title" content="{{ $pub.name }}" />
+{{- end }}
+{{- end }}
+{{- end }}

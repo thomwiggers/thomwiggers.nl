@@ -11,6 +11,7 @@
 {{- end }}
 
 # Manual added
+/publications/page/* /publications/ 301
 /p/* /publications/:splat 301
 /post/* /blog/:splat 301
 /publication/* /publications/:splat 301

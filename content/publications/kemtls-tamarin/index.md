@@ -20,8 +20,9 @@ publishDate: 2022-05-18T11:33:09+02:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "ESORICS 2022"
-publication_short: "ESORICS 2022"
+publication:
+  name: "ESORICS 2022"
+  short_name: "ESORICS 2022"
 
 abstract: |
   KEMTLS is a proposal for changing the TLS handshake to authenticate the

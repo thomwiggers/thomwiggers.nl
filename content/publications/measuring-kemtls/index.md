@@ -24,8 +24,9 @@ publishDate: 2021-07-05T11:42:25+02:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Progress in Cryptology — Latincrypt 2021"
-publication_short: "Latincrypt 2021"
+publication:
+  name: "Progress in Cryptology — Latincrypt 2021"
+  short_name: "Latincrypt 2021"
 
 abstract: |
   KEMTLS (CCS 2020) is a novel alternative to the Transport Layer Security (TLS) handshake that integrates post-quantum algorithms.
