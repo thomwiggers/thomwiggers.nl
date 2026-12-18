@@ -1,4 +1,5 @@
 ---
+slug: in-the-end-everything-needs-to-be-post-quantum
 title: "In the end, everything needs to be post-quantum. But how?"
 event_url: https://www.ntnu.edu/iik/resistant/2026
 location: Røros Hotel

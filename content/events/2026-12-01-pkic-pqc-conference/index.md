@@ -1,4 +1,5 @@
 ---
+slug: post-quantum-security-of-ipsec-ikev2
 title: "Post-Quantum Security of IPsec / IKEv2"
 event_url: https://pkic.org/events/pqc-conference-amsterdam-nl/sessions/post-quantum-security-of-ipsec-ikev2/
 location: Meervaart
@@ -35,8 +36,7 @@ image:
   focal_point: ""
   preview_only: false
 links:
-  - icon: video
-    name: Video
+  - type: video
     url: https://www.youtube.com/watch?v=YTXdrEP9yZQ
 slides: ""
 projects: []
