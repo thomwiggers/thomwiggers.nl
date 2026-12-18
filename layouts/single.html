@@ -276,9 +276,10 @@
           </div>
         {{ end }}
 
-        {{ if .Params.publication }}
+        {{ $pub := partial "functions/resolve_publication.html" . }}
+        {{ if not $pub.is_empty }}
           <div class="font-bold text-2xl">{{ i18n "publication" }}</div>
-          <div>{{ .Params.publication | markdownify }}</div>
+          <div>{{ $pub.display | markdownify }}{{ with $pub.publisher }}. {{ . | markdownify }}{{ end }}</div>
         {{ end }}
 
         {{ if eq .Type "events" }}

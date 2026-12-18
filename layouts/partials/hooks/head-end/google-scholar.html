@@ -19,13 +19,14 @@
   {{ end }}
 {{ end }}
 
-{{ if .Params.publication -}}
-{{ if in .Params.publication_types "thesis" -}}
-<meta name="citation_dissertation_institution" content="{{ .Params.publication }}" />
-{{ else if in .Params.publication_types "paper-conference" }}
-<meta name="citation_conference_title" content="{{ .Params.publication }}" />
-{{ else if in .Params.publication_types "article-journal" }}
-<meta name="citation_journal_title" content="{{ .Params.publication }}" />
+{{ $pub := partial "functions/resolve_publication.html" . }}
+{{ with $pub.name -}}
+{{ if in $.Params.publication_types "thesis" -}}
+<meta name="citation_dissertation_institution" content="{{ $pub.name }}" />
+{{ else if in $.Params.publication_types "paper-conference" }}
+<meta name="citation_conference_title" content="{{ $pub.name }}" />
+{{ else if in $.Params.publication_types "article-journal" }}
+<meta name="citation_journal_title" content="{{ $pub.name }}" />
 {{- end }}
 {{- end }}
 {{- end }}
