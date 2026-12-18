@@ -1,9 +1,11 @@
-{{ if .IsPage | and (eq .Type "publication") }}
+{{ if .IsPage | and (eq .Type "publications") }}
 {{/* based on page_metadata_authors.html */}}
-{{- $taxonomy := "authors" }}
-{{ if .Param $taxonomy }}
-  {{ range $index, $value := (.GetTerms $taxonomy) }}
-    <meta name="citation_author" content="{{ .LinkTitle }}" />
+{{- $authors := .Params.authors -}}
+{{- if $authors -}}
+  {{- if not (reflect.IsSlice $authors) }}{{ $authors = slice $authors }}{{ end -}}
+  {{- range $authors -}}
+    {{- $profile := partial "functions/get_author_profile" (dict "slug" (. | urlize) "title" .) }}
+    <meta name="citation_author" content="{{ $profile.title | default . }}" />
   {{- end -}}
 {{- end }}
 
@@ -12,7 +14,7 @@
 
 {{ $resource := .Page.Resources.GetMatch (printf "%s.pdf" .Page.File.ContentBaseName) }}
 {{ with $resource }}
-  <meta name="citation_pdf_url" content="{{ .Permalink }}" />
+  <meta name="citation_pdf_url" content="https://thomwiggers.nl{{ .RelPermalink }}" />
 {{ else }}
   {{ if .Params.url_pdf }}
     <meta name="citation_pdf_url" content="{{ .Params.url_pdf | absURL }}" />
