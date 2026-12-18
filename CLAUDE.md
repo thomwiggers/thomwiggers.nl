@@ -10,7 +10,7 @@ pnpm build    # Build site + generate Pagefind search index
 hugo          # Build only
 ```
 
-The Hugo version is pinned in `hugoblox.yaml`. The site is deployed to Cloudflare Pages via `wrangler.toml`.
+The Hugo version is pinned in `wrangler.toml` (`HUGO_VERSION`, used by CI and Cloudflare Pages). HugoBlox v0.12 needs Hugo 0.161.x: 0.162+ breaks its templates. pnpm must use `nodeLinker: hoisted` so Hugo can run the Tailwind CLI. The site is deployed to Cloudflare Pages via `wrangler.toml`.
 
 ## Architecture
 

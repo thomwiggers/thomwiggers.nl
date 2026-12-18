@@ -1,7 +1,7 @@
 name: Build
 
 env:
-  NODE_VERSION: '20'
+  NODE_VERSION: '22'
 
 on:
   # Standalone trigger for PR validation
@@ -54,7 +54,7 @@ jobs:
         # Read HUGO_VERSION from wrangler.toml [vars] section
         VERSION=$(grep -m1 '^HUGO_VERSION = ' wrangler.toml | sed 's/HUGO_VERSION = "\(.*\)"/\1/')
 
-        DEFAULT_VERSION="0.159.2"
+        DEFAULT_VERSION="0.161.1"
         VERSION=${VERSION:-$DEFAULT_VERSION}
 
         if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
