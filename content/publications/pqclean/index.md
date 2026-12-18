@@ -20,8 +20,9 @@ publishDate: 2022-03-14T14:58:33+01:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Security Standardization Research (IEEE EuroS&P Workshops 2022)"
-publication_short: "SSR 2022"
+publication:
+  name: "Security Standardization Research (IEEE EuroS&P Workshops 2022)"
+  short_name: "SSR 2022"
 
 abstract: |
   The NIST post-quantum cryptography (PQC) standardization project is probably

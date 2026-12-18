@@ -25,8 +25,8 @@ publishDate: 2021-05-25T09:43:12+02:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "PQCrypto 2021"
-publication_short: ""
+publication:
+  name: "PQCrypto 2021"
 
 abstract: |
   In this paper, we study implementations of post-quantum signature schemes on

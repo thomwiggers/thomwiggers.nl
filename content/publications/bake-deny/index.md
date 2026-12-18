@@ -22,8 +22,8 @@ publishDate: 2025-08-15T14:17:10-07:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "USENIX Security '25"
-publication_short: ""
+publication:
+  name: "USENIX Security '25"
 
 abstract: |
   The Signal protocol relies on a handshake protocol, formerly X3DH and now PQXDH, to set up secure conversations. One of its privacy properties, of value to Signal, is deniability, allowing users to deny participation in communications. Prior analyses of deniability for these protocols, including post-quantum variants, use models highly tailored to the individual protocols and generally make ad-hoc adaptations to "standard" AKE definitions, obscuring the concrete deniability guarantees and complicating comparisons across protocols. Building on Hashimoto et al.'s abstraction for Signal handshake protocols (USENIX '25), we address this gap by presenting a unified framework for analyzing their deniability.

@@ -20,8 +20,8 @@ lastmod: 2021-10-05T10:56:00+02:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "ESORICS 2021"
-publication_short: ""
+publication:
+  name: "ESORICS 2021"
 
 abstract: |
   While server-only authentication with certificates is the most widely used mode of operation for the Transport Layer Security (TLS) protocol on the world wide web, there are many applications where TLS is used in a different way or with different constraints.

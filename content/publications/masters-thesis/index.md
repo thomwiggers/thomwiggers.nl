@@ -22,7 +22,8 @@ publication_types:
 
 # Publication name and optional abbreviated version
 # i.e. published in
-publication: "Master's thesis"
+publication:
+  name: "Master's thesis"
 #publication_short = "In *ICA*"
 
 # Abstract and optional short version

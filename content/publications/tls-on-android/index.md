@@ -16,8 +16,9 @@ publishDate: 2023-06-05T16:01:22+02:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication: "International Workshop on Traffic Measurements for Cybersecurity"
-publication_short: "WMTC 2023"
+publication:
+  name: "International Workshop on Traffic Measurements for Cybersecurity"
+  short_name: "WTMC 2023"
 
 abstract: >
     The ubiquitous use of smartphones has contributed to more and more users conducting their online browsing activities through apps, rather than web browsers. In order to provide a seamless browsing experience to the users, apps rely on a variety of HTTP-based APIs and third-party libraries, and make use of the TLS protocol to secure the underlying communication. With NIST's recent announcement of the first standards for post-quantum algorithms, there is a need to better understand the constraints and requirements of TLS usage by Android apps in order to make an informed decision for migration to the post-quantum world.

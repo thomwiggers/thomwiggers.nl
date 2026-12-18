@@ -3,7 +3,8 @@ title: "Implementing Prøst on ARM11"
 date: "2015-04-10"
 authors: ["thom"]
 publication_types: ["Bachelor thesis"]
-publication: "Bachelor's thesis"
+publication:
+  name: "Bachelor's thesis"
 abstract: "Bachelor's thesis on implementing the Prøst permutation on ARM11"
 featured: false
 projects: ['bachelors-thesis']

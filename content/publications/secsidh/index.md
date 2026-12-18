@@ -24,8 +24,8 @@ publishDate: 2023-06-05T16:40:16+02:00
 publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated publication name.
-publication: "IACR Communications in Cryptology"
-publication_short: ""
+publication:
+  name: "IACR Communications in Cryptology"
 
 abstract: |
   In this work, we assess the real-world practicality of CSIDH, an isogeny-based non-interactive key exchange. We provide the first thorough assessment of the practicality of CSIDH in higher parameter sizes for conservative estimates of quantum security, and with protection against physical attacks.
