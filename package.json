@@ -13,7 +13,7 @@
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
     "pagefind": "^1.6.0",
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "tailwindcss": "^4.3.5"
   }
 }
